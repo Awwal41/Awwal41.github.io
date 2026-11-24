@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-16T22:55:09Z",
+  "generatedAt": "2026-11-24T00:58:14Z",
   "scholar": {
     "profile": "https://scholar.google.com/citations?user=AO3d_BoAAAAJ&hl=en",
     "citations": 44,
@@ -263,43 +263,6 @@
       "#216e39"
     ],
     "weeks": [
-      [
-        {
-          "date": "2025-11-16",
-          "count": 0,
-          "color": "#ebedf0"
-        },
-        {
-          "date": "2025-11-17",
-          "count": 0,
-          "color": "#ebedf0"
-        },
-        {
-          "date": "2025-11-18",
-          "count": 0,
-          "color": "#ebedf0"
-        },
-        {
-          "date": "2025-11-19",
-          "count": 0,
-          "color": "#ebedf0"
-        },
-        {
-          "date": "2025-11-20",
-          "count": 0,
-          "color": "#ebedf0"
-        },
-        {
-          "date": "2025-11-21",
-          "count": 0,
-          "color": "#ebedf0"
-        },
-        {
-          "date": "2025-11-22",
-          "count": 0,
-          "color": "#ebedf0"
-        }
-      ],
       [
         {
           "date": "2025-11-23",
@@ -2195,6 +2158,48 @@
         },
         {
           "date": "2026-11-16",
+          "count": 0,
+          "color": "#ebedf0"
+        },
+        {
+          "date": "2026-11-17",
+          "count": 0,
+          "color": "#ebedf0"
+        },
+        {
+          "date": "2026-11-18",
+          "count": 0,
+          "color": "#ebedf0"
+        },
+        {
+          "date": "2026-11-19",
+          "count": 0,
+          "color": "#ebedf0"
+        },
+        {
+          "date": "2026-11-20",
+          "count": 0,
+          "color": "#ebedf0"
+        },
+        {
+          "date": "2026-11-21",
+          "count": 0,
+          "color": "#ebedf0"
+        }
+      ],
+      [
+        {
+          "date": "2026-11-22",
+          "count": 0,
+          "color": "#ebedf0"
+        },
+        {
+          "date": "2026-11-23",
+          "count": 0,
+          "color": "#ebedf0"
+        },
+        {
+          "date": "2026-11-24",
           "count": 0,
           "color": "#ebedf0"
         }
