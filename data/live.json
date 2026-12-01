@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-24T00:58:14Z",
+  "generatedAt": "2026-12-01T03:56:11Z",
   "scholar": {
     "profile": "https://scholar.google.com/citations?user=AO3d_BoAAAAJ&hl=en",
     "citations": 44,
@@ -11,7 +11,7 @@
     {
       "title": "From Knowledge to Action: Outcomes of the 2025 Large Language Model (LLM) Hackathon for Applications in Materials Science and Chemistry",
       "year": 2026,
-      "venue": "arXiv (Cornell University)",
+      "venue": "arXiv",
       "type": "preprint",
       "typeLabel": "Preprint",
       "citedBy": 5,
@@ -54,7 +54,7 @@
       "venue": "ChemEngineering",
       "type": "article",
       "typeLabel": "Journal",
-      "citedBy": 5,
+      "citedBy": 4,
       "url": "https://doi.org/10.3390/chemengineering10010001",
       "authors": "Bukola Mepaiyeda, Michal Ezeh, O. A. Olafadehan, and 3 others"
     },
@@ -64,7 +64,7 @@
       "venue": "Petroleum Science and Engineering",
       "type": "article",
       "typeLabel": "Journal",
-      "citedBy": 2,
+      "citedBy": 3,
       "url": "https://doi.org/10.11648/j.pse.20250902.13",
       "authors": "Awwal D. Oladipupo, Isaac Johnson, Opeyemi Adebayo, and 2 others"
     },
@@ -255,7 +255,7 @@
     }
   ],
   "contributions": {
-    "total": 1762,
+    "total": 1753,
     "colors": [
       "#9be9a8",
       "#40c463",
@@ -263,43 +263,6 @@
       "#216e39"
     ],
     "weeks": [
-      [
-        {
-          "date": "2025-11-23",
-          "count": 0,
-          "color": "#ebedf0"
-        },
-        {
-          "date": "2025-11-24",
-          "count": 0,
-          "color": "#ebedf0"
-        },
-        {
-          "date": "2025-11-25",
-          "count": 1,
-          "color": "#9be9a8"
-        },
-        {
-          "date": "2025-11-26",
-          "count": 8,
-          "color": "#9be9a8"
-        },
-        {
-          "date": "2025-11-27",
-          "count": 0,
-          "color": "#ebedf0"
-        },
-        {
-          "date": "2025-11-28",
-          "count": 0,
-          "color": "#ebedf0"
-        },
-        {
-          "date": "2025-11-29",
-          "count": 0,
-          "color": "#ebedf0"
-        }
-      ],
       [
         {
           "date": "2025-11-30",
@@ -2200,6 +2163,43 @@
         },
         {
           "date": "2026-11-24",
+          "count": 0,
+          "color": "#ebedf0"
+        },
+        {
+          "date": "2026-11-25",
+          "count": 0,
+          "color": "#ebedf0"
+        },
+        {
+          "date": "2026-11-26",
+          "count": 0,
+          "color": "#ebedf0"
+        },
+        {
+          "date": "2026-11-27",
+          "count": 0,
+          "color": "#ebedf0"
+        },
+        {
+          "date": "2026-11-28",
+          "count": 0,
+          "color": "#ebedf0"
+        }
+      ],
+      [
+        {
+          "date": "2026-11-29",
+          "count": 0,
+          "color": "#ebedf0"
+        },
+        {
+          "date": "2026-11-30",
+          "count": 0,
+          "color": "#ebedf0"
+        },
+        {
+          "date": "2026-12-01",
           "count": 0,
           "color": "#ebedf0"
         }
