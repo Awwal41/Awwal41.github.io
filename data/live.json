@@ -1,13 +1,23 @@
 {
-  "generatedAt": "2026-12-01T03:56:11Z",
+  "generatedAt": "2026-12-08T03:00:31Z",
   "scholar": {
     "profile": "https://scholar.google.com/citations?user=AO3d_BoAAAAJ&hl=en",
-    "citations": 44,
+    "citations": 45,
     "hIndex": 4,
     "i10Index": 1,
-    "fetchedAt": "2026-10-21"
+    "fetchedAt": "2026-12-08"
   },
   "works": [
+    {
+      "title": "Hierarchical transfer learning: an agile and equitable strategy for machine-learning interatomic models",
+      "year": 2026,
+      "venue": "npj Computational Materials",
+      "type": "article",
+      "typeLabel": "Journal",
+      "citedBy": 5,
+      "url": "https://doi.org/10.1038/s41524-025-01863-4",
+      "authors": "Rebecca Lindsey, Awwal D. Oladipupo, Sorin Bastea, and 3 others"
+    },
     {
       "title": "From Knowledge to Action: Outcomes of the 2025 Large Language Model (LLM) Hackathon for Applications in Materials Science and Chemistry",
       "year": 2026,
@@ -17,16 +27,6 @@
       "citedBy": 5,
       "url": "https://doi.org/10.48550/arxiv.2605.03205",
       "authors": "Aritra Roy, Kevin Shen, Andrew MacBride, and 97 others"
-    },
-    {
-      "title": "Hierarchical transfer learning: an agile and equitable strategy for machine-learning interatomic models",
-      "year": 2026,
-      "venue": "npj Computational Materials",
-      "type": "article",
-      "typeLabel": "Journal",
-      "citedBy": 4,
-      "url": "https://doi.org/10.1038/s41524-025-01863-4",
-      "authors": "Rebecca Lindsey, Awwal D. Oladipupo, Sorin Bastea, and 3 others"
     },
     {
       "title": "2025 LLM Hackathon for Application in Chemistry and Materials Science Submissions Related to Knowledge Infrastructure",
@@ -255,7 +255,7 @@
     }
   ],
   "contributions": {
-    "total": 1753,
+    "total": 1743,
     "colors": [
       "#9be9a8",
       "#40c463",
@@ -263,43 +263,6 @@
       "#216e39"
     ],
     "weeks": [
-      [
-        {
-          "date": "2025-11-30",
-          "count": 0,
-          "color": "#ebedf0"
-        },
-        {
-          "date": "2025-12-01",
-          "count": 4,
-          "color": "#9be9a8"
-        },
-        {
-          "date": "2025-12-02",
-          "count": 9,
-          "color": "#9be9a8"
-        },
-        {
-          "date": "2025-12-03",
-          "count": 0,
-          "color": "#ebedf0"
-        },
-        {
-          "date": "2025-12-04",
-          "count": 0,
-          "color": "#ebedf0"
-        },
-        {
-          "date": "2025-12-05",
-          "count": 0,
-          "color": "#ebedf0"
-        },
-        {
-          "date": "2025-12-06",
-          "count": 0,
-          "color": "#ebedf0"
-        }
-      ],
       [
         {
           "date": "2025-12-07",
@@ -2200,6 +2163,43 @@
         },
         {
           "date": "2026-12-01",
+          "count": 0,
+          "color": "#ebedf0"
+        },
+        {
+          "date": "2026-12-02",
+          "count": 0,
+          "color": "#ebedf0"
+        },
+        {
+          "date": "2026-12-03",
+          "count": 0,
+          "color": "#ebedf0"
+        },
+        {
+          "date": "2026-12-04",
+          "count": 0,
+          "color": "#ebedf0"
+        },
+        {
+          "date": "2026-12-05",
+          "count": 3,
+          "color": "#9be9a8"
+        }
+      ],
+      [
+        {
+          "date": "2026-12-06",
+          "count": 0,
+          "color": "#ebedf0"
+        },
+        {
+          "date": "2026-12-07",
+          "count": 0,
+          "color": "#ebedf0"
+        },
+        {
+          "date": "2026-12-08",
           "count": 0,
           "color": "#ebedf0"
         }
