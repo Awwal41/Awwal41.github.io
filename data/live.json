@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T10:51:27Z",
+  "generatedAt": "2026-12-21T21:42:19Z",
   "scholar": {
     "profile": "https://scholar.google.com/citations?user=AO3d_BoAAAAJ&hl=en",
     "citations": 44,
@@ -9,14 +9,14 @@
   },
   "works": [
     {
-      "title": "Hierarchical transfer learning: an agile and equitable strategy for machine-learning interatomic models",
-      "year": 2026,
-      "venue": "npj Computational Materials",
+      "title": "Knowledge Infrastructure: Building Better Ways to Know in Materials Science and Chemistry with Large Language Models",
+      "year": 2027,
+      "venue": "Digital Discovery",
       "type": "article",
       "typeLabel": "Journal",
-      "citedBy": 5,
-      "url": "https://doi.org/10.1038/s41524-025-01863-4",
-      "authors": "Rebecca Lindsey, Awwal D. Oladipupo, Sorin Bastea, and 3 others"
+      "citedBy": 0,
+      "url": "https://doi.org/10.1039/d6dd00815a",
+      "authors": "Aritra Roy, Kevin Shen, Andrew MacBride, and 93 others"
     },
     {
       "title": "From Knowledge to Action: Outcomes of the 2025 Large Language Model (LLM) Hackathon for Applications in Materials Science and Chemistry",
@@ -24,9 +24,19 @@
       "venue": "arXiv",
       "type": "preprint",
       "typeLabel": "Preprint",
-      "citedBy": 5,
+      "citedBy": 6,
       "url": "https://doi.org/10.48550/arxiv.2605.03205",
       "authors": "Aritra Roy, Kevin Shen, Andrew MacBride, and 97 others"
+    },
+    {
+      "title": "Hierarchical transfer learning: an agile and equitable strategy for machine-learning interatomic models",
+      "year": 2026,
+      "venue": "npj Computational Materials",
+      "type": "article",
+      "typeLabel": "Journal",
+      "citedBy": 5,
+      "url": "https://doi.org/10.1038/s41524-025-01863-4",
+      "authors": "Rebecca K. Lindsey, Awwal D. Oladipupo, Sorin Bastea, and 3 others"
     },
     {
       "title": "2025 LLM Hackathon for Application in Chemistry and Materials Science Submissions Related to Knowledge Infrastructure",
@@ -54,7 +64,7 @@
       "venue": "ChemEngineering",
       "type": "article",
       "typeLabel": "Journal",
-      "citedBy": 4,
+      "citedBy": 5,
       "url": "https://doi.org/10.3390/chemengineering10010001",
       "authors": "Bukola Mepaiyeda, Michal Ezeh, O. A. Olafadehan, and 3 others"
     },
@@ -94,7 +104,7 @@
       "venue": "Journal of Petroleum Exploration and Production Technology",
       "type": "article",
       "typeLabel": "Journal",
-      "citedBy": 20,
+      "citedBy": 21,
       "url": "https://doi.org/10.1007/s13202-022-01525-x",
       "authors": "Kingsley E. Abhulimen and Awwal D. Oladipupo"
     }
@@ -255,7 +265,7 @@
     }
   ],
   "contributions": {
-    "total": 1733,
+    "total": 1732,
     "colors": [
       "#9be9a8",
       "#40c463",
@@ -263,43 +273,6 @@
       "#216e39"
     ],
     "weeks": [
-      [
-        {
-          "date": "2025-12-14",
-          "count": 0,
-          "color": "#ebedf0"
-        },
-        {
-          "date": "2025-12-15",
-          "count": 0,
-          "color": "#ebedf0"
-        },
-        {
-          "date": "2025-12-16",
-          "count": 0,
-          "color": "#ebedf0"
-        },
-        {
-          "date": "2025-12-17",
-          "count": 0,
-          "color": "#ebedf0"
-        },
-        {
-          "date": "2025-12-18",
-          "count": 0,
-          "color": "#ebedf0"
-        },
-        {
-          "date": "2025-12-19",
-          "count": 5,
-          "color": "#9be9a8"
-        },
-        {
-          "date": "2025-12-20",
-          "count": 0,
-          "color": "#ebedf0"
-        }
-      ],
       [
         {
           "date": "2025-12-21",
@@ -2200,6 +2173,38 @@
         },
         {
           "date": "2026-12-15",
+          "count": 2,
+          "color": "#9be9a8"
+        },
+        {
+          "date": "2026-12-16",
+          "count": 2,
+          "color": "#9be9a8"
+        },
+        {
+          "date": "2026-12-17",
+          "count": 0,
+          "color": "#ebedf0"
+        },
+        {
+          "date": "2026-12-18",
+          "count": 0,
+          "color": "#ebedf0"
+        },
+        {
+          "date": "2026-12-19",
+          "count": 0,
+          "color": "#ebedf0"
+        }
+      ],
+      [
+        {
+          "date": "2026-12-20",
+          "count": 0,
+          "color": "#ebedf0"
+        },
+        {
+          "date": "2026-12-21",
           "count": 2,
           "color": "#9be9a8"
         }
