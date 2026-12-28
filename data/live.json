@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T21:42:19Z",
+  "generatedAt": "2026-12-28T23:24:44Z",
   "scholar": {
     "profile": "https://scholar.google.com/citations?user=AO3d_BoAAAAJ&hl=en",
     "citations": 44,
@@ -24,7 +24,7 @@
       "venue": "arXiv",
       "type": "preprint",
       "typeLabel": "Preprint",
-      "citedBy": 6,
+      "citedBy": 7,
       "url": "https://doi.org/10.48550/arxiv.2605.03205",
       "authors": "Aritra Roy, Kevin Shen, Andrew MacBride, and 97 others"
     },
@@ -265,7 +265,7 @@
     }
   ],
   "contributions": {
-    "total": 1732,
+    "total": 1730,
     "colors": [
       "#9be9a8",
       "#40c463",
@@ -273,43 +273,6 @@
       "#216e39"
     ],
     "weeks": [
-      [
-        {
-          "date": "2025-12-21",
-          "count": 2,
-          "color": "#9be9a8"
-        },
-        {
-          "date": "2025-12-22",
-          "count": 0,
-          "color": "#ebedf0"
-        },
-        {
-          "date": "2025-12-23",
-          "count": 0,
-          "color": "#ebedf0"
-        },
-        {
-          "date": "2025-12-24",
-          "count": 0,
-          "color": "#ebedf0"
-        },
-        {
-          "date": "2025-12-25",
-          "count": 0,
-          "color": "#ebedf0"
-        },
-        {
-          "date": "2025-12-26",
-          "count": 0,
-          "color": "#ebedf0"
-        },
-        {
-          "date": "2025-12-27",
-          "count": 0,
-          "color": "#ebedf0"
-        }
-      ],
       [
         {
           "date": "2025-12-28",
@@ -2207,6 +2170,43 @@
           "date": "2026-12-21",
           "count": 2,
           "color": "#9be9a8"
+        },
+        {
+          "date": "2026-12-22",
+          "count": 0,
+          "color": "#ebedf0"
+        },
+        {
+          "date": "2026-12-23",
+          "count": 0,
+          "color": "#ebedf0"
+        },
+        {
+          "date": "2026-12-24",
+          "count": 0,
+          "color": "#ebedf0"
+        },
+        {
+          "date": "2026-12-25",
+          "count": 0,
+          "color": "#ebedf0"
+        },
+        {
+          "date": "2026-12-26",
+          "count": 0,
+          "color": "#ebedf0"
+        }
+      ],
+      [
+        {
+          "date": "2026-12-27",
+          "count": 0,
+          "color": "#ebedf0"
+        },
+        {
+          "date": "2026-12-28",
+          "count": 0,
+          "color": "#ebedf0"
         }
       ]
     ]
